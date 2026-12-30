@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>菅屋長頼とは｜菅屋長頼データベース</title>
+  <meta name="description" content="徳川家康を招いた宴から、能登に残る二通の手紙まで。織田信長のそばで菅屋長頼がどんな仕事をしていたかを紹介します。">
+  <style>:root {
+  --paper:#f8f5ed;
+  --ink:#211f1a;
+  --muted:#6a6256;
+  --line:#d6cdbd;
+  --red:#902f1c;
+  --gold:#b08a49;
+  --sans:"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;
+  --bar:80px;
+  font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif;
+  color:var(--ink);
+  background:var(--paper);
+  scroll-padding-top:var(--bar);
+  -webkit-text-size-adjust:100%;
+}
+* { box-sizing:border-box }
+body,h1,h2,h3,p { margin:0 }
+a { color:inherit; text-decoration:none }
+button,select,input { color:inherit; font:inherit; border-radius:0; background:none; border:none; padding:0 }
+button,select,summary { cursor:pointer }
+button { letter-spacing:inherit }
+img { display:block; width:100%; height:auto }
+svg { flex:none; width:1.35em; height:1.35em; stroke:currentColor; fill:none; stroke-width:1.6 }
+.symbols { position:absolute; width:0; height:0 }
+[hidden] { display:none!important }
+:focus-visible { outline:3px solid #17728b; outline-offset:4px }
+.wrap { width:min(85%,1290px); margin:auto }
+header { position:sticky; top:0; z-index:3; background:var(--paper); box-shadow:0 1px #51371125 }
+.bar,.brand,nav,.lookup,.link,.actions,.cta,.heading,.source-link,footer .wrap,.controls,.results-head,.search-row,.search { display:flex; align-items:center }
+.bar { max-width:1760px; margin:auto; padding:0 4.5%; height:var(--bar); gap:3.2vw; white-space:nowrap }
+.brand { gap:13px; font-size:21px; font-weight:600; letter-spacing:.075em; line-height:1.2; margin-right:auto }
+.brand small { display:block; font:10px Georgia,serif; letter-spacing:.22em; margin-top:5px; color:#71624b }
+.seal { font-size:18px; writing-mode:vertical-rl; background:#a03420; color:var(--paper); letter-spacing:.04em; line-height:1; padding:3px 4px; border:1px solid; outline:1px solid #a03420; border-radius:4px 2px 4px 2px; transform:rotate(-2deg) }
+nav { gap:clamp(20px,2.65vw,50px); font-size:15px; font-weight:600; letter-spacing:.06em }
+nav a { padding-block:10px }
+.lookup,.cta { color:#fffaf1; letter-spacing:.09em; font-weight:600; justify-content:center; transition:background .18s }
+.lookup { background:#24241e; gap:12px; padding:13px 23px; font-size:15px }
+#menu-toggle { display:none }
+.hero {
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  min-height:clamp(520px,43.5vw,780px);
+  background:linear-gradient(90deg,#fff5dcdf,#fae6c0ba 37%,#c5aa77 67%),url("assets/sugenoya-ritual-administrator-hero.png") left 30%/220% auto;
+  border-bottom:3px double #a58a5d;
+}
+.hero::before {
+  content:""; position:absolute; inset:0; z-index:-1;
+  background:url("assets/sugenoya-ritual-administrator-hero.png") right top/auto 100% no-repeat;
+  mask-image:linear-gradient(90deg,transparent 23%,#0002 34%,#000 60%);
+}
+.hero .wrap { padding:58px 0 62px 1.3% }
+.role,.reading { display:flex; align-items:center; font-weight:600 }
+.role { font-size:clamp(15px,1.2vw,21px); letter-spacing:.16em; color:#662219; gap:1em }
+.role::before { content:""; width:38px; height:1px; background:currentColor }
+.role span { height:1em; width:1px; background:#985e44; transform:rotate(18deg) }
+h1 { width:clamp(382px,34.5vw,580px); margin:clamp(17px,1.65vw,28px) 0 10px -.5vw }
+.reading { width:clamp(382px,34.5vw,580px); margin-left:-.5vw; font-size:clamp(14px,1.12vw,20px); letter-spacing:.48em }
+.reading span { width:50%; text-align:center; padding-left:.48em }
+.hero p { margin:clamp(24px,2.3vw,40px) 0; line-height:2.05; font-size:clamp(16px,1.35vw,23px); font-weight:600; letter-spacing:.055em }
+.actions { gap:32px }
+.cta { gap:24px; background:var(--red); min-height:58px; font-size:16px; padding:0 24px; box-shadow:inset 0 0 0 3px var(--red),inset 0 0 0 4px #edd9ac88 }
+.hero .actions .link { gap:6px }
+.link,.source-link { width:fit-content; gap:14px; font-size:15px; letter-spacing:.055em; font-weight:600 }
+.link { border-bottom:1px solid; padding-block:6px }
+.link svg,.source-link svg { width:1.6em; transition:translate .2s }
+.art-credit { position:absolute; right:2.3vw; bottom:16px; color:#fff6e3; font:12px var(--sans); letter-spacing:.13em; text-shadow:0 1px 4px #000 }
+.section { padding-block:clamp(48px,4.5vw,85px) clamp(62px,6vw,100px) }
+.heading { gap:28px; margin-bottom:32px }
+.heading::before { content:""; height:1px; background:var(--line); flex:1; order:1 }
+.heading .link { order:2 }
+h2 { display:flex; align-items:center; font-size:clamp(30px,2.55vw,44px); letter-spacing:.125em; line-height:1.45 }
+h2::before { content:""; width:5px; height:1.04em; background:var(--red); border-right:1px solid var(--red); padding-right:3px; background-clip:content-box; margin-right:18px }
+.scenes { display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(20px,2.35vw,45px) }
+.scenes a { display:flex; flex-direction:column }
+.painting { aspect-ratio:1.92; position:relative; overflow:hidden; background:#ab9466 }
+.painting::before,.painting::after { content:""; position:absolute; inset:0 }
+.painting::before { background:url("assets/archive/emaki.webp") center 0%/auto 303%; transition:transform .55s }
+.scenes a:nth-child(2) .painting::before { background-position:center 50% }
+.scenes a:nth-child(3) .painting::before { background-position:center 100% }
+.painting::after { background:linear-gradient(10deg,#1a140de6,transparent 52%) }
+.painting span { position:absolute; z-index:1; bottom:7%; left:5%; color:white; font:clamp(30px,2.55vw,44px) Georgia,serif; letter-spacing:.04em }
+.painting small { margin-left:14px; font:15px "Hiragino Mincho ProN","Yu Mincho",serif; letter-spacing:.13em }
+h3 { font-size:clamp(20px,1.6vw,26px); line-height:1.55; letter-spacing:.035em }
+.scenes h3 { margin:23px 0 13px }
+.scenes p,.feature p,article p { line-height:2; letter-spacing:.035em }
+.scenes p { font:15px/1.97 var(--sans); color:#514b41; margin-bottom:19px }
+.source-link { margin-top:auto; color:var(--red); padding-top:15px; border-top:1px solid var(--line); width:100%; justify-content:space-between }
+.note { display:block; margin-top:30px; color:var(--muted); font:12px/1.8 var(--sans) }
+#letter,footer,.controls { background:#202720; color:var(--paper) }
+.feature { display:grid; align-items:center; grid-template-columns:1.04fr 1fr; padding-block:clamp(58px,6vw,106px); gap:7% }
+.feature-copy { order:1 }
+.feature h2 { font-size:18px; color:#e1c790 }
+.feature h2::before { background-color:#c2a060; border-color:#c2a060; margin-right:12px }
+.feature .shelf { font-size:14px; letter-spacing:.1em; margin-top:2em }
+.feature h3 { font-size:clamp(28px,2.5vw,42px); letter-spacing:.12em; margin:5px 0 20px }
+.feature .link { margin-top:26px; color:#f7d799 }
+.feature figure { margin:0 }
+.feature figcaption { color:#dacfb9; font:12px var(--sans); margin-top:9px }
+.illustration { display:block; position:relative; cursor:zoom-in; color:#fff; overflow:hidden }
+.illustration svg { position:absolute; bottom:0; right:0; background:#141713cc; box-sizing:content-box; padding:9px }
+footer .wrap { justify-content:space-between; padding-block:42px; letter-spacing:.1em }
+footer svg { transform:rotate(-90deg) }
+@media (hover:hover) {
+  nav a:hover,.heading .link:hover,.actions .link:hover,.scenes a:hover h3,summary:hover { color:var(--red) }
+  .lookup:hover,.cta:hover { background:#6e2416 }
+  .scenes a:hover .painting::before { transform:scale(1.05) }
+  .link:hover svg,.scenes a:hover .source-link svg { translate:4px 0 }
+}
+
+/* 検索と索引 */
+#database { max-width:1130px }
+.search-row,#options,#categories,.results-head,#results,#more,#guide,.controls,article { font-family:var(--sans) }
+.search-row { border:1px solid #908572; background:#fffdf9 }
+.search { flex:1; min-width:0; gap:16px; padding-left:22px; color:var(--muted) }
+.search input { width:100%; min-width:0; height:60px; font-size:16px; color:var(--ink) }
+.search input:focus { outline:none }
+.search-row:focus-within { outline:2px solid #977433 }
+#filter { font-size:14px; padding-inline:25px; height:34px; border-left:1px solid var(--line) }
+#filter::after { content:"＋"; margin-left:10px }
+#filter[aria-expanded=true]::after { content:"−" }
+#options { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); padding:20px; gap:20px; background:#eee8da; font-size:13px }
+#options select, #order { border:1px solid var(--line); padding:10px; font-size:14px; background:var(--paper) }
+#options select { display:block; margin-top:6px; width:100% }
+#categories { display:flex; flex-wrap:wrap; margin:24px 0 20px; gap:6px 8px }
+#categories button { padding:10px 13px; font-size:14px; background:#eee9dd }
+#categories span { margin-left:7px; font:13px Georgia,serif }
+#categories [aria-pressed=true] { background:#302e26; color:white }
+#family-intro { padding:14px 0 20px; border-bottom:1px solid var(--line) }
+#family-intro h3 { font-size:21px; line-height:1.55 }
+#family-intro p { margin:10px 0; font:15px/1.85 var(--sans) }
+.family-path { display:grid; grid-template-columns:9em 1fr; column-gap:20px; padding:14px 0 2px; border-top:1px solid var(--line) }
+.family-path h4 { grid-row:span 2; color:var(--red); margin:0; font-size:17px; line-height:1.65 }
+#family-intro .family-path p { margin:0 }
+.family-path .refs { display:flex; flex-wrap:wrap; gap:0 24px }
+#family-intro .refs a { border:0; font-family:var(--sans) }
+@media (max-width:680px) {
+  .family-path { display:block }
+  .family-path h4 { margin-bottom:6px }
+  .family-path .refs { display:grid; grid-template-columns:repeat(2,1fr); gap:0 8px }
+}
+.results-head { justify-content:space-between; font-size:14px; margin-bottom:10px; color:var(--muted) }
+#count b { font:24px Georgia,serif; color:var(--ink) }
+#order { padding:6px 10px }
+#results { border-top:1px solid #998c77 }
+.row { display:grid; grid-template-columns:9em 1fr auto 24px; align-items:center; padding:23px 12px; gap:22px; border-bottom:1px solid var(--line) }
+.meta,.grade,.row small { font:13px/1.75 var(--sans); color:var(--muted) }
+.meta b { display:block; font-weight:500; color:var(--red) }
+.row strong { display:block; font:600 18px/1.6 "Hiragino Mincho ProN","Yu Mincho",serif; margin-bottom:4px }
+.row small { display:block; font-size:14px }
+.row .match { color:#795125; margin-top:5px; font-size:13px }
+.grade { white-space:nowrap; color:#5a5747; padding:1px 7px; border:1px solid var(--line) }
+.row svg { color:var(--red) }
+#more { display:block; padding:13px 35px; margin:30px auto; border:1px solid #988971; font-size:14px }
+.empty { padding:40px 12px; line-height:1.9; text-align:center }
+details { font-size:14px; line-height:1.9 }
+#guide { margin-top:36px; padding:17px 20px; background:#eee9dd }
+details p { margin-top:12px }
+details b { margin-right:12px }
+
+/* 項目と史料画像 */
+body:has(dialog[open]) { overflow:hidden }
+dialog { border:none; padding:0; color:var(--ink); background:var(--paper); max-width:94vw; width:820px; max-height:90dvh; overscroll-behavior:contain }
+dialog::backdrop { background:#141512ab }
+.controls { min-height:56px; padding:5px 12px 5px 23px; gap:10px; font-size:14px; position:sticky; top:0; z-index:1 }
+.controls span { margin-right:auto; font-size:13px }
+.controls button:disabled { opacity:.4; cursor:default }
+.controls button { min-width:42px; min-height:42px; display:grid; place-items:center }
+#back { border-right:1px solid #ffffff5c; min-height:26px; padding-right:14px; color:#ffe3ab }
+#detail { padding:36px 6% 48px; font-size:15px; overflow-wrap:anywhere }
+#detail h2 { font:600 clamp(22px,2vw,30px)/1.55 "Hiragino Mincho ProN","Yu Mincho",serif; letter-spacing:.035em; margin:12px 0 18px }
+#detail h2::before { display:none }
+#detail h3 { font-size:16px; margin:28px 0 8px; color:#753221 }
+#detail .grade { margin-right:15px }
+#detail .original { background:#eee8db; padding:20px; font:18px/2.05 "Hiragino Mincho ProN","Yu Mincho",serif }
+#detail p { white-space:pre-line }
+.scan-strip { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:12px }
+.scan-thumb { cursor:zoom-in; border:1px solid var(--line); background:#eee8db; padding:3px }
+.scan-thumb img { display:block; width:112px; height:108px; object-fit:contain }
+#detail details { margin-top:18px; border-bottom:1px solid var(--line); padding-bottom:14px }
+#detail dl { display:grid; grid-template-columns:auto 1fr; gap:9px 22px; font-size:14px; line-height:1.7; margin:25px 0 0; padding:20px; background:#eee9dd }
+dt { color:var(--muted) }
+dd { margin:0 }
+.refs a { display:block; font-size:14px; line-height:1.7; padding:11px 0; color:#354b44; border-bottom:1px solid var(--line) }
+.refs a::after { content:"　→" }
+.refs a[target]::after { content:"　↗" }
+#viewer { width:96vw; height:94dvh; max-height:94dvh; background:#141713; color:white }
+#viewer[open] { display:flex; flex-direction:column }
+#viewer .controls { font-size:22px }
+#canvas { overflow:auto; flex:1 }
+#scan { width:100%; height:100%; object-fit:contain }
+@media (hover:hover) {
+  .row:hover,#more:hover,#categories button[aria-pressed=false]:hover { background:#e8e0d0 }
+  .controls button:hover { color:#e7bf7a }
+  .refs a:hover { text-decoration:underline; color:var(--red) }
+}
+
+@media (max-width:1060px) {
+  :root { --bar:70px }
+  .bar { padding:0 4%; gap:21px }
+  .brand { font-size:18px }
+  .brand small { font-size:9px }
+  nav { gap:18px; font-size:14px }
+  .lookup { padding:11px 16px; font-size:14px }
+  .wrap { width:89% }
+  .hero { min-height:480px }
+  .hero .wrap { padding-left:0 }
+  .hero::before { background-position:calc(100% + 6vw) top; mask-image:linear-gradient(90deg,transparent 31%,#000 64%) }
+  .hero p { font-size:15px; letter-spacing:.02em }
+  .scenes h3 { font-size:19px }
+  .feature { gap:5% }
+}
+@media (min-width:981px) and (max-width:1350px) {
+  .bar:has(a[href$="#family"]) { gap:16px; padding-inline:2% }
+  .bar:has(a[href$="#family"]) nav { gap:13px; font-size:14px; letter-spacing:0 }
+}
+@media (max-width:980px) {
+  nav { display:none; position:absolute; inset:100% 0 auto; background:var(--paper); padding:16px 6% 24px; box-shadow:0 10px 15px #37220f20 }
+  nav.open { display:grid; gap:0 }
+  nav a { padding:16px 0; border-top:1px solid var(--line); font-size:16px }
+  #menu-toggle { display:grid; place-items:center; min-width:36px; min-height:44px; font-size:18px }
+}
+@media (max-width:900px) {
+  .hero { min-height:436px }
+  .hero::before { background-position:calc(100% + 12vw) top; mask-image:linear-gradient(90deg,transparent 40%,#000 70%) }
+  h1,.reading { width:335px }
+  .role { font-size:14px }
+  .actions { gap:20px }
+  .cta { min-height:52px; padding:0 20px; gap:14px; font-size:15px }
+  .scenes { gap:16px }
+  .scenes h3 { font-size:clamp(15px,2.16vw,18px); margin:16px 0 8px }
+  .scenes p,.feature p { font-size:14px }
+  .source-link { font-size:13px; gap:4px }
+  .row { gap:12px; grid-template-columns:7.5em 1fr auto 22px }
+}
+@media (max-width:680px) {
+  :root { --bar:62px }
+  .bar { padding:0 3% 0 5%; gap:12px }
+  .brand { font-size:16px; letter-spacing:.03em; gap:9px }
+  .brand small { font-size:8px; letter-spacing:.13em; margin-top:3px }
+  .seal { font-size:13px; padding:3px }
+  .lookup { font-size:0; padding:0; min-width:36px; height:44px; background:transparent; color:var(--ink); gap:0 }
+  .lookup:hover { background:none; color:var(--red) }
+  .lookup svg { width:23px; height:23px }
+  .hero { --art:min(98vw,460px); background:linear-gradient(#fff4d8bc,#ffefd0d9),url("assets/sugenoya-ritual-administrator-hero.png") left top/auto 180%; min-height:0 }
+  .hero::before {
+    height:var(--art); background-position:calc(100% + var(--art) * .23) top;
+    mask-image:linear-gradient(90deg,transparent 3%,#0002 22%,#000 58%),linear-gradient(black 68%,transparent 100%);
+    mask-composite:intersect;
+  }
+  .hero .wrap { width:90%; padding:0 0 36px; position:relative }
+  h1,.role,.reading { position:absolute; margin:0; top:calc(var(--art) * .1) }
+  h1 { width:calc(var(--art) * .17); left:calc(var(--art) * .065) }
+  .role,.reading { writing-mode:vertical-rl; font-size:clamp(12px,3.4vw,16px) }
+  .role { left:0; gap:.65em; top:calc(var(--art) * .16); letter-spacing:.1em }
+  .role span { height:1px; width:1em; transform:rotate(-15deg) }
+  .role::before { height:22px; width:1px }
+  .reading { left:calc(var(--art) * .25); width:auto; height:calc(var(--art) * .68); font-size:clamp(12px,3.3vw,15px) }
+  .reading span { height:50%; width:auto; padding:.4em 0 0 }
+  .art-credit { bottom:auto; top:calc(var(--art) * .77); right:5%; font-size:10px }
+  .hero p { margin:0 0 22px; padding-top:calc(var(--art) * .93); font-size:clamp(13px,3.92vw,18px); line-height:1.9; text-align:center; letter-spacing:.015em }
+  .actions { justify-content:center; gap:6vw }
+  .cta { font-size:14px; padding:0 16px; gap:10px }
+  .link { font-size:14px; gap:8px }
+  .section { padding:38px 0 48px }
+  h2 { font-size:25px; letter-spacing:.08em }
+  h2::before { margin-right:12px; width:4px; padding-right:2px }
+  .heading { gap:14px; margin-bottom:23px }
+  .scenes,.feature { display:flex; flex-direction:column; gap:36px }
+  .scenes h3 { font-size:21px }
+  .scenes p,.feature p,.source-link { font-size:15px }
+  .feature { padding-block:42px; gap:26px }
+  .feature .shelf { margin-top:1em }
+  .feature h3 { margin:3px 0 12px }
+  .feature .link { margin-top:15px }
+  .search { padding-left:11px; gap:6px }
+  .search input { height:50px }
+  .search input::placeholder { font-size:12px }
+  #filter { padding:0 10px; font-size:13px }
+  #filter:after { margin-left:3px }
+  #options { grid-template-columns:1fr; gap:12px; padding:14px }
+  #options select { font-size:16px }
+  #categories { display:grid; grid-template-columns:repeat(2,1fr); gap:5px; margin:16px 0 }
+  #categories button { display:flex; align-items:center; justify-content:space-between; font-size:13px; padding:10px 12px; min-height:40px }
+  .row { grid-template-columns:1fr auto; padding:18px 0; gap:10px }
+  .row svg { display:none }
+  .meta b { display:inline; margin-right:10px }
+  .row>span:nth-child(2) { grid-area:2/1/3/3 }
+  .row strong { font-size:17px }
+  .row small { font-size:13px }
+  #detail { padding:22px 5% 32px }
+  #detail dl { padding:12px; gap:6px 12px }
+  #detail .original { padding:12px; font-size:16px }
+  .controls { padding:5px 6px 5px 12px; gap:5px }
+  #detail h2 { font-size:20px }
+  #detail p { font-size:14px }
+  footer .wrap { font-size:13px; letter-spacing:0 }
+  footer .link { font-size:12px }
+}
+@media (max-width:365px) {
+  .bar { gap:4px }
+  .brand { font-size:14px }
+  .brand small { letter-spacing:.04em }
+  .actions { gap:14px }
+  .cta { padding-inline:12px; letter-spacing:.03em }
+  .link { font-size:13px }
+  h2 { font-size:21px }
+  .heading { gap:8px }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,:before,:after { transition:none!important }
+}
+
+main article { font-family:inherit }
+#menu [aria-current] { color:var(--red); box-shadow:inset 0 -2px }
+.opening { display:grid; grid-template-columns:1fr 1.1fr; align-items:center; width:min(90%,1210px); margin:clamp(35px,5vw,80px) auto; column-gap:6% }
+.identity { align-self:end }
+.identity p { color:var(--red); font-size:clamp(15px,1.3vw,19px); font-weight:600; letter-spacing:.18em; display:flex; align-items:center; gap:1em }
+.identity p::before { content:""; width:2em; border-top:1px solid }
+.identity h1 { width:auto; position:static; font-size:clamp(45px,5.2vw,80px); margin:25px 0 16px; line-height:1.35; letter-spacing:.08em }
+.identity rt { font-size:.25em; letter-spacing:.12em; font-weight:400; padding-bottom:.25em }
+.identity small { font-size:.52em; margin-left:.18em }
+.lead { align-self:start; font-size:clamp(17px,1.43vw,21px); font-weight:500 }
+.lead p + p,.text p + p { margin-top:1em }
+figure { margin:0 }
+figcaption { font:13px/1.6 var(--sans); color:var(--muted); margin-top:9px }
+.opening figure { grid-column:2; grid-row:1 / 3; position:relative }
+.opening img { aspect-ratio:1.32; object-fit:cover; object-position:38% center }
+.opening figcaption { text-align:right; position:absolute; right:0 }
+.pages { width:min(89%,1090px); margin:auto; display:grid; grid-template-columns:240px minmax(0,700px); gap:0 7%; border-top:3px double #bcae92; padding:clamp(40px,5vw,72px) 0 }
+.pages aside { position:sticky; top:calc(var(--bar) + 40px); align-self:start; border-top:1px solid var(--line); counter-reset:part }
+.pages aside a { display:flex; align-items:baseline; padding:17px 0; gap:14px; border-bottom:1px solid var(--line); font-size:16px; font-weight:600 }
+.pages aside a::before { counter-increment:part; content:counter(part,decimal-leading-zero); font:italic 17px Georgia,serif; color:var(--red) }
+.pages a:hover,.further a:hover { color:var(--red); text-decoration:underline; text-underline-offset:5px }
+.text { font-size:clamp(18px,1.55vw,20px); line-height:2; letter-spacing:.025em }
+.text rt { letter-spacing:.02em; font-size:.6em }
+.text section { scroll-margin-top:28px }
+.text section + section { margin-top:2.5em; border-top:1px solid var(--line); padding-top:2.5em }
+.text h2,.further h2 { display:block; font-size:clamp(25px,2.6vw,36px); letter-spacing:.05em; margin-bottom:.8em; text-wrap:balance }
+.text h2::before,.further h2::before { display:none }
+.text figure { margin:1.5em 0 }
+.text img { aspect-ratio:2.05; object-fit:cover; object-position:50% 34% }
+.text blockquote { font-weight:600; font-size:1.14em; color:#6c2918; border-left:3px solid var(--red); padding:.2em 0 .2em 1.1em; margin:1.4em 0; line-height:1.75; letter-spacing:.04em }
+.text blockquote small { display:block; font-weight:400; font-size:.8em; color:var(--ink); margin-top:.35em }
+.letters { margin:1.6em 0; background:#e9ebdf; color:#254736; padding:.45em 1.4em }
+.letters div { display:flex; align-items:baseline; padding:.8em 0; gap:1.3em }
+.letters div + div { border-top:1px solid #bec8b9 }
+.letters dt { font:600 .8em var(--sans); flex:none }
+.letters dd { margin:0; line-height:1.7; font-weight:600 }
+.evidence { display:block; color:var(--red); margin-top:1.35em; font:600 15px/1.8 var(--sans) }
+.evidence::after,.further a::after { content:" →"; color:var(--red) }
+.names { padding:1.65em 0 0; border-top:3px double #bcae92; margin-top:3em; color:#504839; font:16px/1.85 var(--sans) }
+.names h3 { font-size:18px; margin-bottom:.7em }
+.further { width:min(89%,820px); margin:0 auto 6vw }
+.further h2 { font-size:26px }
+.further a { border-top:1px solid var(--line); display:flex; gap:1em; align-items:baseline; padding:1.1em 0; font-size:17px }
+.further b { min-width:6em; color:var(--red); font-size:1.22em }
+.further a::after { margin-left:auto }
+@media(max-width:960px) {
+  .pages { display:block; width:min(88%,680px) }
+  .pages aside { display:none }
+  .opening { column-gap:4%; grid-template-columns:1.15fr 1fr }
+  .opening { margin-bottom:54px }
+  .opening img { aspect-ratio:.92; object-position:33% center }
+}
+@media(max-width:720px) {
+  .opening { display:block; width:min(89%,540px); margin:28px auto 35px }
+  .identity p { font-size:14px }
+  .identity h1 { font-size:clamp(39px,11.5vw,56px); margin:16px 0 }
+  .identity rt { font-size:13px }
+  .opening img { aspect-ratio:1.88; object-position:center 40% }
+  .opening figcaption { position:static; margin-top:5px }
+  figcaption { font-size:12px }
+  .lead { margin-top:18px }
+  .text,.lead { font-size:clamp(17px,4.5vw,19px) }
+  .text p,.lead p { line-height:1.94; letter-spacing:.02em }
+  .pages,.further { width:min(89%,540px); padding:32px 0 }
+  .text h2,.further h2 { font-size:clamp(22px,6vw,28px); letter-spacing:.02em }
+  .text img { aspect-ratio:1.5 }
+  .text blockquote { padding-left:.75em; font-size:1.06em }
+  .letters { padding:0 1em }
+  .letters div { display:block }
+  .letters dt { margin-bottom:.4em }
+  .evidence { font-size:14px }
+  .further a { font-size:15px; display:block; position:relative; padding-right:2em }
+  .further b { display:block; margin-bottom:.25em }
+  .further a::after { position:absolute; right:0; top:36% }
+  footer .wrap { width:90%; font-size:13px; letter-spacing:0 }
+}
+</style>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M1 12h21m-7-6 7 6-7 6"/></symbol>
+    <symbol id="glass" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m15.5 15.5 6 6"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m4 4 16 16M4 20 20 4"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="M4 4h16M4 12h16M4 20h16"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><use href="#glass"/><path d="M6 10h8m-4-4v8"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  </svg>
+  <header>
+    <div class="bar">
+      <a class="brand" href="index.html#top">
+        <span class="seal" aria-hidden="true">菅屋<br>長頼</span>
+        <span>菅屋長頼データベース<small lang="en">SUGENOYA NAGAYORI ARCHIVE</small></span>
+      </a>
+      <nav id="menu" aria-label="メイン">
+        <a href="#top" aria-current="page">菅屋長頼とは</a>
+        <a href="index.html#steps">長頼の足跡</a>
+        <a href="index.html#letter">史料を読む</a>
+        <a href="index.html#biography">評伝</a>
+        <a href="index.html#timeline">年表</a>
+        <a href="index.html#connections">人物相関図</a>
+      <a href="index.html#family">その後の菅屋家</a></nav>
+      <a class="lookup" href="index.html#database"><svg aria-hidden="true"><use href="#glass"/></svg>横断検索</a>
+      <button id="menu-toggle" aria-label="メニュー" aria-controls="menu" aria-expanded="false"><svg aria-hidden="true"><use href="#list"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <article>
+      <div class="opening">
+        <div class="identity">
+          <p>織田信長の側近</p>
+          <h1><ruby>菅屋<rt>すげのや</rt></ruby><ruby>長頼<rt>ながより</rt></ruby><small>とは</small></h1>
+        </div>
+        <figure>
+          <img src="assets/archive/scenes/T011.webp" width="768" height="512" alt="七尾城に馬で入る菅屋長頼の想像図">
+          <figcaption>能登・七尾城の長頼（想像図）</figcaption>
+        </figure>
+        <div class="lead">
+          <p>織田信長にどうしても聞いてもらいたい話がある。そんなとき、遠く能登の武士たちが頼りにしたのが、菅屋長頼です。</p>
+          <p>長頼は、各地から届く訴えを信長に取り次ぎ、その返事を伝えた戦国の武将です。ときには、ずいぶん言い出しにくい用事も回ってきます。</p>
+        </div>
+      </div>
+
+      <div class="pages">
+        <aside aria-label="このページの目次">
+          <a href="#stage">家康を迎えた日の一幕</a>
+          <a href="#roster">安土と戦場の名簿</a>
+          <a href="#noto">七尾城と二人の武将</a>
+          <a href="#replies">能登に残った二通の返事</a>
+          <a href="#kyoto">本能寺の変と長頼の最期</a>
+        </aside>
+        <div class="text">
+          <section id="stage">
+            <h2>家康を迎えた日の一幕</h2>
+            <p>1582年5月19日。琵琶湖のほとりの安土で、信長は同盟相手の徳川家康をもてなしていました。</p>
+            <p>ひとしきり舞を楽しんだあとも、まだ日が高い。それなら、明日の予定だった能も今日見せよう。そう言って出番を繰り上げた信長が、能の出来に腹を立て、役者を叱りつけてしまいました。</p>
+            <figure>
+              <img src="assets/archive/scenes/T032.webp" width="768" height="512" alt="金屏風の前で舞う幸若大夫と、見物する武将たち">
+              <figcaption>安土の惣見寺で家康をもてなす席（想像図）</figcaption>
+            </figure>
+            <p>家康はまだ席にいます。信長は、さっき舞い終えた<ruby>幸若大夫<rt>こうわかだゆう</rt></ruby>にもう一度舞ってもらいたいと言い出します。</p>
+            <p>信長はそばに仕える長頼と<ruby>長谷川竹<rt>はせがわたけ</rt></ruby>の二人を、使いに出しました。つい今しがた、目の前で一人が叱られたばかりです。二人がどう切り出したかを、信長の家臣だった<ruby>太田牛一<rt>おおたぎゅういち</rt></ruby>が『信長公記』に書き残しています。</p>
+            <blockquote>能のあとで舞をお願いするのは、<wbr>本来の順序にかないませんが……</blockquote>
+            <p>こちらも作法は承知しています、と先に断ったのです。それから、信長様がぜひとのお望みですから、もう一番、と。</p>
+            <p>幸若大夫はもう一番舞い、信長の機嫌も直りました。褒美をやるからと大夫を呼びに行く、ずっと気楽なほうの使いは、森蘭丸に回っています。</p>
+            <a class="evidence" href="index.html#event-T032">年表と原文　惣見寺での「もう一番」</a>
+          </section>
+          <section id="roster">
+            <h2>安土と戦場の名簿</h2>
+            <p>長頼はふだん、九右衛門と呼ばれていました。『信長公記』をさかのぼると、家康をもてなした日の十三年前に、もう「菅屋九右衛門」の名があります。</p>
+            <p>1569年、今の三重県にある大河内城を織田軍が包囲したとき、長頼は城を囲む柵を見回る当番の一人でした。翌年には信長の使いとして敵の陣へ出向き、日を決めて一戦交えようと申し入れています。</p>
+            <p>1578年の正月。安土の城下で火事がありました。信長は、火元の家臣が妻子を安土に呼び寄せていなかったことをとがめます。ほかに家族を国元に残した者はいないか。長頼が名簿をつけて調べました。</p>
+            <p>妻子がまだ来ていない者が、弓を扱う兵に六十人、信長の身辺を守る武士にも六十人。百二十人そろって、罰に道を直すよう命じられました。</p>
+            <figure>
+              <img loading="lazy" src="assets/archive/scenes/T029.webp" width="768" height="512" alt="米俵のそばで名簿を手に兵と話す長頼">
+              <figcaption>今の長野県松本市にあたる深志で、兵に米を配る様子（想像図）</figcaption>
+            </figure>
+            <p>四年後、武田家を攻めた織田軍の陣中でも、長頼が名簿をつけています。今度は、兵の食べる米が足りなくなりそうだと信長が心配したからです。人数に応じて米が配られました。</p>
+            <p>安土では、長頼が来て名簿を広げると、百二十人が罰を受けました。今度ばかりは、自分の名前がちゃんと載っているか、兵のほうから確かめに来たかもしれません。</p>
+            <a class="evidence" href="index.html#event-T029">年表と原文　安土と信濃、二度の人数調べ</a>
+          </section>
+          <section id="noto">
+            <h2>七尾城と二人の武将</h2>
+            <p>1581年の春、信長は長頼に、今の石川県にある七尾城を預けました。主君に代わって城を守る「城代」です。じつは、長頼が七尾に来る何年も前から、能登には長頼を頼りにしていた人がいました。</p>
+            <p>その一人が、<ruby>長<rt>ちょう</rt></ruby><ruby>連龍<rt>つらたつ</rt></ruby>。長が名字です。まだ僧侶だったころ、上杉謙信の軍勢が七尾城に迫り、助けの兵を求めて安土に渡りました。家に伝わる『長家譜』によれば、信長に話を通してくれたのが長頼でした。</p>
+            <p>援軍は間に合わず、城は落ち、連龍は父と兄を失いました。今度は故郷へ帰って家を立て直したい。その願いも長頼が取り次いだと伝わります。</p>
+            <p>やがて武士に戻った連龍は、能登でかつての仲間、<ruby>温井景隆<rt>ぬくいかげたか</rt></ruby>と戦い、二度勝ちます。すると安土の長頼に、連龍が約束を破って攻めてきた、こちらはどうしたらいいか、と訴える手紙が届きました。</p>
+            <p>差出人は、二度負けたほうの温井景隆です。</p>
+            <p>連龍が故郷に帰れるように骨を折った長頼を、帰ってこられて一番困った景隆も頼りにしていた。敵味方の両方から話が入ってくる人です。信長が長頼に七尾城を預けた理由の一つは、このあたりにあったのかもしれません。</p>
+            <a class="evidence" href="index.html#event-T088">年表と原文　温井景隆から長頼への相談</a>
+          </section>
+          <section id="replies">
+            <h2>能登に残った二通の返事</h2>
+            <p>信長が能登を前田利家に与え、長頼が七尾を離れてからも、連龍との付き合いは続きます。連龍が白い布を贈ったときの信長の礼状は、こう結んであります。</p>
+            <blockquote>猶菅屋九右衛門尉可申候也<small>なお、詳しいことは菅屋から申し上げます。</small></blockquote>
+            <p>では、連龍から信長へ知らせたいことがあるときは、どうだったでしょう。奥能登での戦いに勝ったと連龍が報告したときの返事が、同じ五月二十七日付で二通残っています。</p>
+            <dl class="letters">
+              <div><dt>信長から</dt><dd>報告は詳しく読みました。</dd></div>
+              <div><dt>長頼から</dt><dd>ご報告の内容は、私から信長様に詳しく申し上げました。</dd></div>
+            </dl>
+            <p>信長は連龍の手柄をたいそう褒めています。この手紙には、どこにも長頼の名がありません。長頼自身の返事が一緒に残ったおかげで、誰がその手柄を信長の耳に入れたのかがわかります。</p>
+            <p>かつて父や兄を救いたいと安土までやって来た人が、今は故郷で兵を率いている。その人に、信長様がお褒めでしたよ、と書き送るのは、長頼にとってもうれしい役目だったのではないでしょうか。</p>
+            <a class="evidence" href="index.html#event-T053">年表と原文　信長と長頼、それぞれの返事</a>
+          </section>
+          <section id="kyoto">
+            <h2>本能寺の変と長頼の最期</h2>
+            <p>1582年6月2日。家康の前で「もう一番」と頼んだ日から、まだ半月もたっていません。京都の本能寺で、信長が家臣の明智光秀に襲われました。</p>
+            <p>この朝、長頼が最期を迎えたのは本能寺から少し離れた二条新御所です。信長の跡を継いでいた息子の信忠とともに戦い、討ち死にしました。</p>
+            <p>『信長公記』に、二条で亡くなった人たちの名簿があります。</p>
+            <figure>
+              <img loading="lazy" src="assets/archive/scenes/T019.webp" width="768" height="512" alt="京の町に立ちのぼる煙を見つめる二人の武士">
+              <figcaption>六月二日の朝、京都（想像図）</figcaption>
+            </figure>
+            <p>安土でも戦場でも、人の名を一人ずつ書き上げるのは長頼の役目でした。今度は太田牛一が、長頼の名を書き留めています。二人目に「菅屋九右衛門」。すぐあとに「菅屋勝次郎」と続きます。</p>
+            <a class="evidence" href="index.html#event-T019">年表と原文　二条で亡くなった二人の菅屋</a>
+          </section>
+          <div class="names">
+            <h3>長頼の名前と年齢</h3>
+            <p>「菅屋」は「菅谷」とも書きます。ここでは江戸時代の『吉利支丹物語』にある「すげのや九右衛門」にならい、すげのやと読みます。すがやと読む資料もあります。</p>
+            <p>生まれた年も、初めて信長に仕えた年もわかっていません。年表では1539年生まれと仮定しています。家康を迎えた年、長頼は43歳になります。</p>
+          </div>
+        </div>
+      </div>
+    </article>
+    <div class="further">
+      <h2>長頼をもう少し知る</h2>
+      <a href="index.html#biography"><b>評伝</b>尾張の父と子の物語から</a>
+      <a href="index.html#timeline"><b>年表</b>合戦や町づくりの記録と地図</a>
+      <a href="index.html#connections"><b>人物相関図</b>信長や家康、能登の人々との縁</a>
+      <a href="index.html#afterword"><b>後日談</b>安土に残された二歳の仙千代</a>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="index.html">菅屋長頼データベース</a><a class="link" href="#top">ページ上部へ ↑</a></div></footer>
+  <script>const $ = id => document.getElementById(id);
+function menu(open) {
+  $("menu-toggle").setAttribute("aria-expanded", open);
+  $("menu").classList.toggle("open", open);
+  $("menu-toggle").querySelector("use").setAttribute("href", open ? "#cross" : "#list");
+}
+$("menu-toggle").onclick = () => menu(!$("menu").classList.contains("open"));
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && $("menu").classList.contains("open")) {
+    menu(false);
+    $("menu-toggle").focus();
+  }
+});
+$("menu").addEventListener("click", () => menu(false));
+</script>
+</body>
+</html>
