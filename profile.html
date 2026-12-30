@@ -350,6 +350,19 @@ figcaption { font:13px/1.6 var(--sans); color:var(--muted); margin-top:9px }
 .text img { aspect-ratio:2.05; object-fit:cover; object-position:50% 34% }
 .text blockquote { font-weight:600; font-size:1.14em; color:#6c2918; border-left:3px solid var(--red); padding:.2em 0 .2em 1.1em; margin:1.4em 0; line-height:1.75; letter-spacing:.04em }
 .text blockquote small { display:block; font-weight:400; font-size:.8em; color:var(--ink); margin-top:.35em }
+#passages { margin-top:2.5em; border-top:1px solid var(--line); padding-top:1.5em; scroll-margin-top:12px }
+.facsimiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,266px),1fr)); gap:32px; margin:1em 0 }
+.facsimiles figure { margin:0 }
+.facsimiles h3 { font-size:1.1em; margin:0 0 .5em -.45em }
+.scan { display:block; position:relative; cursor:zoom-in }
+.facsimiles .scan img { aspect-ratio:auto; object-fit:contain }
+.scan::after { content:""; position:absolute; box-sizing:border-box; border:2px solid #ad3021; pointer-events:none }
+.scan.roster::after { left:28%; top:6%; width:8.2%; height:16.7% }
+.scan.letter::after { left:14.5%; top:23.5%; width:12%; height:35.2% }
+.facsimiles figcaption p { margin-top:1em; font:16px/1.8 var(--sans); color:var(--ink) }
+.facsimiles .print { font:18px/1.8 "Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif }
+.facsimiles mark { background:none; color:var(--red); font-weight:600 }
+#passages small { display:block; color:var(--muted); font:14px/1.8 var(--sans) }
 .sources,.names { color:#514938; font:16px/1.9 var(--sans); border-top:1px solid var(--line); padding:1em 0 }
 .sources { margin-top:3.5em }
 .sources summary,.names summary { font-weight:600; color:var(--red) }
@@ -535,6 +548,34 @@ figcaption { font:13px/1.6 var(--sans); color:var(--muted); margin-top:9px }
           <p>『朝鮮征伐記』の秀吉は、一軍を任せられる男を五人挙げました。</p>
           <p>『太閤記』で、一軍を送ってほしいと秀吉が頼ったのは、そのうちの一人です。</p>
           <p class="addressee">菅屋九右衛門殿</p>
+          <div id="passages">
+            <p>『朝鮮征伐記』で五人のうち三人目に出てくるのが「菅谷九右衞門」です。『太閤記』の宛名は「菅屋九右衛門殿」。長頼の名字には「菅谷」と「菅屋」の二通りの書き方があります。</p>
+            <div class="facsimiles">
+              <figure>
+                <h3>『朝鮮征伐記』の五人</h3>
+                <a class="scan roster" href="assets/archive/volumes/chosen-seibatsuki.jpg" target="_blank" rel="noopener">
+                  <img loading="lazy" src="assets/archive/volumes/chosen-seibatsuki.jpg" width="1220" height="2232" alt="『朝鮮征伐記』に並ぶ五人のうち三人目、菅谷九右衞門の紙面を拡大（別タブ）">
+                </a>
+                <figcaption>
+                  <a href="https://dl.ndl.go.jp/pid/3441737/1/42" target="_blank" rel="noopener">国史研究会、1916年刊　42コマ ↗</a>
+                  <p class="print">只今御側に近習仕る野々村三十郞・福富平左衞門・<mark>菅谷九右衞門</mark>・森庄藏・矢部善七等は、一手の大將仕るべき者なり。</p>
+                  <p>今、信長様のおそばに仕えるこの五人は、それぞれ一軍の大将を務められる人たちです。</p>
+                </figcaption>
+              </figure>
+              <figure>
+                <h3>『太閤記』に載る宛名</h3>
+                <a class="scan letter" href="assets/archive/volumes/taikoki-1646.jpg" target="_blank" rel="noopener">
+                  <img loading="lazy" src="assets/archive/volumes/taikoki-1646.jpg" width="1220" height="2232" alt="正保三年版『太閤記』の五月十五日付の書状末尾、菅屋九右衛門殿の紙面を拡大（別タブ）">
+                </a>
+                <figcaption>
+                  <a href="https://dl.ndl.go.jp/pid/2546243/1/8" target="_blank" rel="noopener">林甚右衛門、1646年刊　8コマ ↗</a>
+                  <p class="print">天正十年五月十五日<br>羽柴筑前守秀吉<br><mark>菅屋九右衛門殿</mark></p>
+                  <p>1582年5月15日、羽柴秀吉から菅屋長頼へ。秀吉の書状の原本は未確認です。ここに掲げたのは江戸時代の刊本です。</p>
+                </figcaption>
+              </figure>
+            </div>
+            <small>国立国会図書館デジタルコレクションの紙面から一部を抜粋し、長頼の名に朱枠を付けました。画像を押すと枠のない紙面を拡大できます。</small>
+          </div>
         </section>
 
         <details class="sources">
