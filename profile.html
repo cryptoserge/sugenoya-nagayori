@@ -5,7 +5,7 @@
   <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>菅屋長頼とは｜菅屋長頼データベース</title>
-  <meta name="description" content="秀吉が一軍の大将と評し、柴田勝家が表裏者と呼んだ菅屋長頼。越前へ送った四通の手紙や家康を迎えた日の逸話から、信長の側近の人柄に迫ります。">
+  <meta name="description" content="信長にものを頼みたい人が、まず会いたかった男、菅屋長頼。秀吉が相談相手に挙げ、柴田勝家には煙たがられたという信長の側近です。越前に届いた四通の手紙や、家康を迎えた日のひと幕から、その人柄をたどります。">
   <style>:root {
   --paper:#f8f5ed;
   --ink:#211f1a;
@@ -349,6 +349,48 @@ figcaption { font:13px/1.6 var(--sans); color:var(--muted); margin-top:9px }
 .text h2::before,.further h2::before { display:none }
 .text figure { margin:1.5em 0 }
 .text img { aspect-ratio:2.05; object-fit:cover; object-position:50% 34% }
+.attribution { margin-top:1.4em; padding-left:1em; border-left:2px solid var(--line); color:var(--muted); font:14px/1.85 var(--sans) }
+.text :is(.dispatches,.paired,.handoff) { margin:2em 0; padding:1.15em 0; border-block:1px solid var(--gold) }
+:is(.dispatches,.paired,.handoff) figcaption { margin:0 0 1em; font-family:inherit; font-weight:600; font-size:1.1em; color:var(--ink); text-align:center }
+.dispatches figcaption span,.dispatches small,.handoff small { display:block; margin-top:5px; font:14px/1.8 var(--sans); color:var(--muted); text-align:center }
+.text :is(.dispatches,.paired,.relay) a { text-decoration:none }
+.dispatches ol { margin:0 0 1em; padding:0; list-style:none; counter-reset:letter }
+.dispatches li { position:relative; margin-left:1.1em; padding-left:1.9em; counter-increment:letter }
+.dispatches li:not(:last-child)::before { content:""; position:absolute; left:0; top:1.62em; height:100%; border-left:1px solid var(--gold) }
+.dispatches li::after { content:counter(letter,cjk-ideographic); position:absolute; left:-1em; top:.62em; width:2em; line-height:2; text-align:center; background:#26503f; color:var(--paper); border-radius:50% }
+.dispatches li:nth-child(n+3)::after { background:var(--red) }
+.dispatches a { display:grid; grid-template-columns:11em 1fr auto; align-items:baseline; gap:.45em; padding:.75em 0; line-height:1.75 }
+.dispatches li + li a { border-top:1px solid var(--line) }
+.dispatches b,.paired b { color:#26503f }
+.dispatches li:nth-child(n+3) b,.paired a + a b { color:var(--red) }
+.dispatches a::after,.paired b::after { content:" →"; color:var(--muted) }
+.text :is(.dispatches,.paired,.relay) a:hover { background:#efeada }
+.relay { display:grid; grid-template-columns:auto 1fr auto 1fr auto; align-items:center; text-align:center; padding:0 4% }
+.relay a { white-space:nowrap; letter-spacing:0; font-weight:600; font-size:clamp(13px,3.8vw,18px); line-height:1.7 }
+#oda figure img { aspect-ratio:auto }
+.text .relay img { width:clamp(56px,15vw,90px); aspect-ratio:1; border-radius:50%; border:1px solid var(--gold); margin:0 auto 6px }
+.relay span { position:relative; margin:0 5%; color:var(--red); font:600 clamp(12px,3vw,15px)/2 var(--sans); white-space:nowrap; border-bottom:1px solid; transform:translateY(-100%) }
+.relay span::after { content:""; position:absolute; bottom:-4px; right:0; border-left:7px solid; border-block:4px solid transparent }
+.handoff small { margin-top:1em; font-family:inherit }
+.paired > div { display:grid; grid-template-columns:1fr 1fr }
+.paired a { padding:0 1em .4em; line-height:1.8 }
+.paired a + a { border-left:1px solid var(--line) }
+.paired b,.paired span { display:block }
+.paired span { margin:.5em 0; font-size:1.08em; font-weight:600 }
+.paired mark { color:inherit; background:linear-gradient(transparent 65%,#e4c985 65%) }
+@media(max-width:660px) {
+  .dispatches a { grid-template-columns:1fr auto; gap:0 .3em }
+  .dispatches a span { grid-area:2/1/3/3 }
+  .dispatches small { text-align:left }
+  .dispatches a span { text-wrap:pretty }
+  .paired > div { display:block }
+  .paired a { display:block; padding:0 }
+  .paired a + a { border:0; border-top:1px solid var(--line); padding-top:1em; margin-top:1em }
+  .paired span { margin:.25em 0 }
+  .relay { padding:0 }
+  .relay span { transform:translateY(-90%); letter-spacing:0 }
+  .handoff small { text-wrap:balance }
+}
 .text blockquote { font-weight:600; font-size:1.14em; color:#6c2918; border-left:3px solid var(--red); padding:.2em 0 .2em 1.1em; margin:1.4em 0; line-height:1.75; letter-spacing:.04em }
 .text blockquote small { display:block; font-weight:400; font-size:.8em; color:var(--ink); margin-top:.35em }
 #passages { margin-top:2.5em; border-top:1px solid var(--line); padding-top:1.5em; scroll-margin-top:12px }
@@ -443,29 +485,57 @@ figcaption { font:13px/1.6 var(--sans); color:var(--muted); margin-top:9px }
         <div class="lead">
           <p><strong>「あとは菅屋から」</strong></p>
           <p>織田信長の手紙は、今の言葉にすると、よくこんなひと言で終わります。そこから先が、菅屋長頼の仕事でした。</p>
-          <p>信長の側近だった長頼は、少々おせっかいなほど面倒見のいい人です。頼めば前田利家にまで催促をしてくれます。ただし、頼んだ本人も、長頼からあれこれ言われる覚悟がいります。</p>
+          <p>ところが、手紙を受け取った人たちの側からたどると、順番が逆になります。信長にものを頼みたい人が、まず会いたかったのが、この菅屋です。</p>
         </div>
       </div>
 
       <div class="text">
         <section id="oda">
           <h2><span>秀吉には頼もしく、</span><span>勝家には煙たい男</span></h2>
+          <figure><img loading="lazy" src="assets/archive/scenes/judgments.webp" width="1360" height="649" alt="笑みを浮かべる秀吉と、眉を寄せる勝家"><figcaption>豊臣秀吉（左）と柴田勝家（右）の想像図</figcaption></figure>
           <p>豊臣秀吉が、信長の側近を五人挙げて「一人ひとりが一軍の大将を務められます」と褒める場面が、後世の軍記『朝鮮征伐記』にあります。五人のうちの一人が菅屋九右衛門。長頼の通り名です。</p>
           <p>秀吉の褒め言葉には続きがあります。五人とも先陣に出してしまったら、今度は信長様のおそばが手薄になりますよ、と。</p>
-          <p>一方、北陸で織田軍を率いた柴田勝家は、前田利家を相手に、こんな悪口を言ったと伝わります。</p>
+          <p>実際に秀吉が長頼を頼りにした様子は、越前（今の福井県）に送った手紙にも残っています。信長が越前に攻め込むときに味方をすれば、働きに応じて望みの土地を与えよう。信長がそう約束した手紙に、秀吉も一通添えました。</p>
+          <blockquote>菅屋九右衛門と相談して、私も力を尽くします。<small><a href="index.html#D095">1574年、秀吉の手紙</a>より、現代語訳</small></blockquote>
+          <p>一方、その越前を治めることになった柴田勝家は、前田利家を相手に、こんな悪口を言ったと伝わります。</p>
           <blockquote>表裏ものゝすげの屋と明智<small>表と裏を使い分ける菅屋と明智光秀。『陳善録』より</small></blockquote>
-          <p>『武家事紀』にも勝家のぼやきが残っています。菅屋と明智が何かと間に入ってくる、というのです。信長のすぐそばで各地の武将の言い分を取り次いでいた長頼は、頼む側と口を出される側で、ずいぶん違って見えたのでしょう。</p>
+          <p>『武家事紀』の勝家も、菅屋と明智が何かと間に入ってくる、とこぼしています。勝家がどんなときに菅屋の名を目にしたのか、越前に届いた手紙を一通、読んでみましょう。</p>
+        </section>
+
+        <section id="promise">
+          <h2><span>人に頼られるのが、</span><span>どうも好きな人</span></h2>
+          <p>越前の織田寺と劔神社から、土地をまた測り直されては困る、と菅屋に訴えがありました。勝家が春に測って、ようやく境を決めたばかりです。</p>
+          <p>菅屋は勝家らに、少しぐらい土地が広くても春に決めたままでいいでしょう、ついでに境近くの百姓たちの負担も軽くしてやってください、と<a href="index.html#D109">手紙を出しています</a>。</p>
+          <p>勝家のほうは、その「少しぐらい」がどれだけあるかを知りたかったでしょうに。</p>
+          <p>実はその十日前にも、菅屋は現地の役人に、信長様が格別に気にかけているお寺ですから、と念を押していました。そこへ、もうひと言。</p>
+          <blockquote>拙者申次之寺候間<small>私が取り次ぎをしている寺ですから。<a href="index.html#D108">柴田宮内少輔宛の手紙</a>より</small></blockquote>
+          <p>親身にしてもらえれば、私もうれしい。信長の名前を出したあとで、わざわざ自分の顔まで立ててくれと頼んでいます。</p>
+          <figure>
+            <img loading="lazy" src="assets/archive/scenes/promise.webp" width="1360" height="649" alt="身を乗り出して話す僧と、顔を寄せて耳を傾ける長頼">
+            <figcaption>神社のことを九右衛門にじかに頼んだ千手院（想像図）</figcaption>
+          </figure>
+          <p>その菅屋を頼りにした人たちの手紙も残っています。寺を出てからずいぶん日がたつ千手院という僧が、九右衛門とじかに話をした。留守の仲間に、その首尾を知らせる便りです。</p>
+          <blockquote>力を尽くすと固く引き受けてくださいました。<small><a href="index.html#D344">正蔵主から中憲和尚への手紙</a>より、現代語訳</small></blockquote>
+          <p>信長から許しが出たとは、どこにも書いてありません。菅屋が引き受けてくれた。それだけで、留守を守る仲間に知らせたいほどの朗報だったのでしょう。</p>
+          <aside class="attribution">越前に届いた二通の差出人は菅屋長行です。『福井県史』と『織田町史』は、千手院が会った九右衛門もこの長行とみています。ここでは<a href="index.html#D172">『愛知県史』の説</a>に従い、長行を長頼のもう一つの名としています。</aside>
         </section>
 
         <section id="echizen">
-          <h2><span>世話を焼いた</span><span>相手にも遠慮なし</span></h2>
-          <p>1574年、信長が越前（今の福井県）の人たちに、味方をしてくれたら領地を与えると約束しました。そこへ秀吉が一通添えています。</p>
-          <blockquote>菅屋九右衛門と相談して、私も力を尽くします。<small>秀吉の手紙より、現代語訳</small></blockquote>
-          <p>五年後、同じ越前で、別の土地をめぐって長頼と同僚の下石頼重が四通の手紙を出しました。信長が神社に認めた土地が、まだ引き渡されずにいたのです。</p>
-          <p>前田利家ら三人には「早く土地を渡してください」。土地を耕す人たちには「滞っている年貢を納めなさい」。</p>
-          <p>ここまでなら神社の人たちは大喜びです。ところが残る二通は、その人たちに届きます。</p>
-          <p>仲間内でえこひいきをしたために、こんな有り様になったのではないかと問いただし、個人で借りたお金や米のことまで調べようとしています。</p>
-          <p>土地をもらう側には、秀吉の「菅屋と相談します」が頼もしく響きます。利家の側には、その菅屋から催促が来ます。しかも、いちばん細かく事情を聞かれるのは、世話を焼いてもらった神社のほうです。</p>
+          <h2><span>面倒見はいいけれど、</span><span>やたらと細かい人</span></h2>
+          <p>社殿がひどく傷んでいるのに、修理の頼みの綱だった土地が、信長の約束どおりに引き渡されません。田畑を耕す人たちも、年貢を納めずにいます。</p>
+          <p>長頼と同僚の下石頼重が、前田利家らに土地の引き渡しを、百姓たちに年貢の支払いを催促しました。ここまでなら神社の人たちは大喜びです。</p>
+          <p>ところが、同じ九月十日付の手紙は、あと二通あります。</p>
+          <figure class="dispatches">
+            <figcaption>九月十日　越前への四通<span>下石頼重・菅屋長頼の連名</span></figcaption>
+            <ol>
+              <li><a href="index.html#D110"><b>前田利家ら三人へ</b><span>神社に早く土地を渡すように。</span></a></li>
+              <li><a href="index.html#D111"><b>田畑を耕す百姓へ</b><span>滞っている年貢も一緒に納めるように。</span></a></li>
+              <li><a href="index.html#D112"><b>寺と神社の人たちへ</b><span>個人で借りた銭や米のことも調べます。</span></a></li>
+              <li><a href="index.html#D113"><b>もう一通、寺と神社へ</b><span>身内をひいきしたせいで、こんなに社殿が傷んだのですか。</span></a></li>
+            </ol>
+            <small>宛先を押すと手紙の原文と訳が開きます。</small>
+          </figure>
+          <p>前田利家にまで催促してくれる人がいるのは、ありがたい。おかげで、安土には一人、こちらの借金のことまで知っている男ができてしまいました。</p>
         </section>
 
         <section id="noto">
@@ -476,9 +546,21 @@ figcaption { font:13px/1.6 var(--sans); color:var(--muted); margin-top:9px }
           <blockquote>土地はこれまでどおりにと土肥に言っておきました。ですから、しっかり修理してください。<small>長頼から気多社へ（大意）</small></blockquote>
           <p>神社の人たちが修理を引き受けたことは、もう土肥の耳に入っています。これでは田んぼの収入だけ確保して、あとは知らん顔というわけにはいきません。</p>
           <p>翌年の夏、七尾城を預かって能登へやって来た長頼から、気多社にまた手紙が届きます。去年、安土で決めたとおり、田の扱いは変えません。修理と再建は必ず進めてください、と。</p>
-          <p>ところで、前年に長頼が神社に出した手紙の結びは、信長の手紙とそっくりです。</p>
-          <blockquote>なお、詳しいことは岩越小兵衛が口頭でお伝えします。</blockquote>
-          <p>信長の「あとは菅屋から」が、長頼の手紙では「あとは岩越から」になりました。岩越は半月後に十三か村の田をめぐる交渉の経過を知らせ、長頼の留守中にも自分の名で神社に返事を書いています。菅屋に頼んでおくと、菅屋が留守でも話が進みます。</p>
+          <p>ところで、前年に長頼が気多社に出した手紙を、最後の一行まで読むと、どこかで見た書き方に出会います。</p>
+          <figure class="handoff">
+            <figcaption>手紙の続きを任せた相手</figcaption>
+            <div class="relay">
+              <a href="index.html#D021"><img loading="lazy" src="assets/archive/portraits/P001.webp" width="360" height="360" alt="">織田信長</a>
+              <span>菅屋から</span>
+              <a href="index.html#D007"><img loading="lazy" src="assets/archive/portraits/liaison.webp" width="574" height="574" alt="">菅屋長頼</a>
+              <span>岩越から</span>
+              <a href="index.html#D008"><img loading="lazy" src="assets/archive/portraits/P018.webp" width="360" height="360" alt="">岩越小兵衛</a>
+            </div>
+            <small>信長から塩川へ<br>「猶菅屋九右衞門尉可申候也」</small>
+            <small>長頼から気多社へ<br>「猶岩越小兵衛口上にて可申候条」</small>
+          </figure>
+          <p>信長の「あとは菅屋から」が、長頼の手紙では「あとは岩越から」。半月後、岩越は十三か村の田をめぐる交渉の経過を知らせました。翌年、長頼が用事で摂津へ出かけているときも、岩越が自分の名で神社に返事を書いています。</p>
+          <p>菅屋に頼んでおくと、菅屋が留守でも話が進みます。</p>
         </section>
 
         <section id="stage">
@@ -501,9 +583,36 @@ figcaption { font:13px/1.6 var(--sans); color:var(--muted); margin-top:9px }
         </section>
 
         <section id="letters">
+          <h2><span>人の手柄をちゃんと</span><span>信長に伝えてくれる人</span></h2>
+          <p>能登の武将、<ruby>長連龍<rt>ちょうつらたつ</rt></ruby>が戦に勝って信長に報告すると、五月二十七日付で返事が二通来ました。一通は信長から。もう一通は長頼からです。</p>
+          <figure>
+            <img loading="lazy" src="assets/archive/scenes/report.webp" width="1360" height="649" alt="能登からの報告を伝える長頼と、扇を手に聞き入る信長">
+            <figcaption>長連龍の働きを信長に報告する長頼（想像図）</figcaption>
+          </figure>
+          <p>まず、二通の書き出しを読み比べてみてください。</p>
+          <figure class="paired">
+            <figcaption>五月二十七日　長連龍への返事</figcaption>
+            <div>
+              <a href="index.html#D060">
+                <b>織田信長</b>
+                <span>注進之趣委細<mark>披見</mark>候。</span>
+                ご報告の内容を詳しく読みました。
+              </a>
+              <a href="index.html#D004">
+                <b>菅屋長頼</b>
+                <span>御注進之趣、具致<mark>披露</mark>候。</span>
+                ご報告の内容を詳しく信長様に申し上げました。
+              </a>
+            </div>
+          </figure>
+          <p>信長は「披見」、長頼は「披露」。信長の手紙に、菅屋の名は一度も出てきません。もう一通が残ったおかげで、連龍の手柄を信長に聞かせたのが誰だったのか、私たちにもわかります。</p>
+          <p>信長は、すぐに駆けつけて敵を破った連龍の働きは並ぶ者がない、と褒めています。長頼もわざわざ、信長様はたいそう感心しておいででしたよ、と書き添えました。</p>
+          <p>本人から褒められるのは、もちろんうれしいものです。あとからそばにいた人に「あのとき、ずいぶん感心しておられましたよ」と聞くのも、また格別です。遠く能登にいた連龍には、信長がどんな顔で報告を聞いたかまでは見えませんから。</p>
+        </section>
+
+        <section id="uesugi">
           <h2>敵にも妙に律儀な人</h2>
-          <p>能登の武将、<ruby>長連龍<rt>ちょうつらたつ</rt></ruby>が戦に勝つと、長頼は「私から詳しく申し上げました」と書き、信長が大いに感心していたことまで伝えています。</p>
-          <p>ここまでは誰でも喜んで書けます。長頼は、信長から返事がもらえなかったときにも、ちゃんと返事を書いています。織田軍と戦っていた上杉家の武将たちが、何度も手紙を出したと伝えてきたときのことです。</p>
+          <p>長頼は、信長から返事をもらえなかったときにも、ちゃんと返事を書いています。織田軍と戦っていた上杉家の武将たちが、何度も手紙を出したと伝えてきたときのことです。</p>
           <blockquote>私には一通も届いていません。ただ、同僚の松井友閑のところには届きました。すぐに信長様にお伝えしましたが、お返事はありませんでした。<small>七尾城から上杉方への手紙の大意</small></blockquote>
           <p>使いが捕まったのなら道を変えます。菅屋のところで止まっているのなら、ほかの人を頼ります。信長が聞いたうえで黙っているなら、申し入れを考え直します。同じ「返事がない」でも、明日やることがまるで違います。</p>
           <p>信長が連龍に鹿島郡の半分を与え、例の「あとは菅屋から」と書いたときもそうです。そこに神社の土地が含まれているとわかると、長頼はこう書きました。</p>
@@ -513,9 +622,13 @@ figcaption { font:13px/1.6 var(--sans); color:var(--muted); margin-top:9px }
         </section>
 
         <section id="replies">
-          <h2><span>腕の立つ相手なら、</span><span>味方にしたい</span></h2>
+          <h2><span>敵の腕前にまで</span><span>惚れ込む人</span></h2>
           <p>七尾の武士三人の命を助けて、越後攻めの先陣を任せてほしい。『武家事紀』によると、そう信長に進言した長頼は、三人の腕前を伝えるために、信長のよく知る家臣の名を挙げました。</p>
           <p><ruby>温井<rt>ぬくい</rt></ruby>は佐々成政に、三宅は前田利家に、<ruby>遊佐<rt>ゆさ</rt></ruby>は毛利新助に似ています、と。</p>
+          <figure>
+            <img loading="lazy" src="assets/archive/scenes/T013.webp" width="768" height="512" alt="七尾城の座敷で三人の武士と向き合う長頼">
+            <figcaption>能登の武士たちと長頼（想像図）</figcaption>
+          </figure>
           <p>信長の返事は、それほどの者なら全員に腹を切らせよ、というものでした。</p>
           <p>長頼が思い描いたのは、味方にもう一人、前田利家が増える頼もしさです。同じたとえが、信長には前田利家ほどの男を敵に回す怖さを伝えてしまったのでしょう。</p>
           <p>温井と三宅の兄弟は逃げ、遊佐は命を落としました。『信長公記』には、助命を願った話は出てきません。遊佐らの処罰を命じられた人の名だけが残っています。菅屋九右衛門です。</p>
@@ -531,6 +644,7 @@ figcaption { font:13px/1.6 var(--sans); color:var(--muted); margin-top:9px }
           <p>1582年3月19日、武田家を攻めた織田軍が上諏訪（今の長野県）に陣を移しました。『信長公記』に部隊の指揮官として名を連ねた菅屋、矢部、福富。三人とも、秀吉が大将の器と評した五人に入っています。</p>
           <p>翌日、武田方から寝返った<ruby>木曽義昌<rt>きそよしまさ</rt></ruby>を信長に引き合わせたのは長頼です。ひと月前、義昌が人質に差し出した弟も、長頼が預かっていました。</p>
           <p>その四日後、遠征が長引いて兵も食べ物に困るだろうと、信長は米を配るよう命じました。各隊から何人来ているかを調べ、人数に応じて米を渡す役に指名したのも、長頼でした。</p>
+          <p>長頼に一軍を預けて遠くへやれば、その一軍はずいぶん心強いでしょう。ただ、そうなると、よその隊の米の心配までしてくれる男が一人、信長のそばからいなくなります。</p>
         </section>
 
         <section id="kyoto">
@@ -538,8 +652,8 @@ figcaption { font:13px/1.6 var(--sans); color:var(--muted); margin-top:9px }
           <p>その年の五月、備中高松城（今の岡山市）を水攻めにしていた秀吉は、毛利の大軍を迎え撃つために援軍を必要としていました。『太閤記』に、秀吉が長頼に宛てたという手紙があります。</p>
           <blockquote>此旨宜預御披露候<small>このことを、どうかうまく信長様にお取り次ぎください。</small><small>『太閤記』所収。原本は未確認で、日付は前後の記述と合いません。</small></blockquote>
           <p>秀吉がどんなにうまく手紙を書いても、信長が読み終えて「今さらなぜ援軍がいるのだ」と言い出したら、紙の上の秀吉はもう口がきけません。</p>
-          <p>こんなとき長頼なら、きっと米九万俵のときと同じように、まず「ごもっともでございます」と言います。</p>
-          <p>肝心なのは、そのあと長頼が自分の考えをひと言添えるところです。勝家に言わせれば、菅屋がまた余計な口を挟んだ。遠く備中にいる秀吉にすれば、菅屋がよくぞ言ってくれた。同じひと言でも、立場が替わればこれだけ違います。</p>
+          <p>そこから先は、信長の前にいる人の腕次第です。米九万俵の話の長頼なら、まず「ごもっともでございます」と言って、信長の気を変えさせる理由をひとつ、考えてくれそうです。</p>
+          <p>勝家に言わせれば、菅屋がまた余計な口を挟んだ。遠く備中にいる秀吉にすれば、菅屋がよくぞ言ってくれた。信長にものを頼みたいとき、真っ先に会っておきたいのは、こんな人です。</p>
           <figure>
             <img loading="lazy" src="assets/archive/scenes/T019.webp" width="768" height="512" alt="朝の京に煙が立ちのぼるのを見つめる武士たち">
             <figcaption>1582年6月2日の京都（想像図）</figcaption>
@@ -582,7 +696,7 @@ figcaption { font:13px/1.6 var(--sans); color:var(--muted); margin-top:9px }
           <summary>この話に登場する史料と原文</summary>
           <ul>
             <li><a href="index.html#D268" target="_blank" rel="noopener">秀吉の「一手の大将」<small>（別タブ）</small></a> ／ <a href="index.html#D125" target="_blank" rel="noopener">勝家の「表裏者」<small>（別タブ）</small></a> ／ <a href="index.html#D103" target="_blank" rel="noopener">勝家の「諸事ニ口入」<small>（別タブ）</small></a></li>
-            <li><a href="index.html#event-T066">秀吉の手紙</a> ／ <a href="index.html#event-T074">越前に宛てた四通</a></li>
+            <li><a href="index.html#event-T066">秀吉の手紙</a> ／ <a href="index.html#event-T072">私が取り次ぐ寺</a> ／ <a href="index.html#event-T073">勝家への頼み</a> ／ <a href="index.html#event-T142">千手院の直談</a> ／ <a href="index.html#event-T074">越前に宛てた四通</a></li>
             <li><a href="index.html#event-T041">気多社と土肥への二通</a> ／ <a href="index.html#event-T014">翌年の念押し</a> ／ <a href="index.html#event-T042">十三か村の田</a> ／ <a href="index.html#event-T044">長頼の留守を預かる岩越</a></li>
             <li><a href="index.html#event-T032">家康の前でもう一番の舞</a> ／ <a href="index.html#D258" target="_blank" rel="noopener">米九万俵と信長の裏判<small>（別タブ）</small></a></li>
             <li><a href="index.html#event-T053">能登に届いた二通の手紙</a> ／ <a href="index.html#event-T089">上杉方への返事</a> ／ <a href="index.html#event-T046">鹿島郡の半分</a> ／ <a href="index.html#event-T017">神社の土地と長頼の返事</a></li>
